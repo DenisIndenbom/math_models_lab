@@ -1,0 +1,91 @@
+{
+  "source": "s(x)=sbar+epsilon*cos(x)",
+  "epsilon_magnitude": 0.001,
+  "start_s": 0.251,
+  "target_s": 0.195,
+  "initial_density": 0.7717254730593456,
+  "max_relative_redistribution": 0.005128205128205128,
+  "minimum_source_on_protocol": 0.194,
+  "protocol": {
+    "stages": [
+      "epsilon: 0 to +/-0.001 at s=.251",
+      "s: .251 to .195 at fixed epsilon",
+      "epsilon: +/-0.001 to 0 at s=.195"
+    ],
+    "s_step": 0.001,
+    "epsilon_step": 0.0001,
+    "interpretation": "Stationary continuation without a claim about attraction"
+  },
+  "folds": {
+    "1": {
+      "s": 0.222965737916711,
+      "a1": -0.07319303287040435,
+      "west": 0.7253601179985385,
+      "east": 0.871725826501103,
+      "minimum": 0.7253601179985385,
+      "maximum": 0.871725826501103,
+      "mean": 0.7979136513520165,
+      "epsilon": 0.001,
+      "R_s": 0.16549162294136732,
+      "R_aa": 0.8579603177591157
+    },
+    "-1": {
+      "s": 0.2229657379167082,
+      "a1": 0.07319303287040675,
+      "west": 0.8717258265011076,
+      "east": 0.7253601179985391,
+      "minimum": 0.7253601179985391,
+      "maximum": 0.8717258265011076,
+      "mean": 0.7979136513520191,
+      "epsilon": -0.001,
+      "R_s": -0.15472468545654453,
+      "R_aa": -0.9176638167742468
+    }
+  },
+  "final": {
+    "1": {
+      "s": 0.195,
+      "a1": 0.21617687520406453,
+      "west": 1.0331786799264706,
+      "east": 0.6013791607135134,
+      "minimum": 0.6013791607135134,
+      "maximum": 1.0331786799264706,
+      "mean": 0.8122926176724911,
+      "epsilon": 0.0
+    },
+    "-1": {
+      "s": 0.195,
+      "a1": -0.2161768752040629,
+      "west": 0.601379160713515,
+      "east": 1.033178679926469,
+      "minimum": 0.601379160713515,
+      "maximum": 1.033178679926469,
+      "mean": 0.8122926176724912,
+      "epsilon": 0.0
+    }
+  },
+  "validation": {
+    "same_homogeneous_initial_state_error": 0.0,
+    "mean_source_error": 5.551115123125783e-17,
+    "max_boundary_residual": 7.494005416219807e-16,
+    "arclength_corrector_residual": 6.245004513516506e-16,
+    "fold_residual": 6.841749389252527e-15,
+    "final_vs_uniform_Q1_error": 1.1657341758564144e-14,
+    "mirror_protocol_error": 1.3877787807814457e-14,
+    "shooting_vs_collocation_error": 6.417089082333405e-13,
+    "refined_protocol_error": 1.2323475573339238e-14
+  },
+  "validation_limits": {
+    "same_homogeneous_initial_state_error": 1e-08,
+    "mean_source_error": 1e-12,
+    "max_boundary_residual": 2e-10,
+    "arclength_corrector_residual": 2e-10,
+    "fold_residual": 1e-09,
+    "final_vs_uniform_Q1_error": 1e-08,
+    "mirror_protocol_error": 1e-08,
+    "shooting_vs_collocation_error": 1e-08,
+    "refined_protocol_error": 1e-08
+  },
+  "validation_pass": true,
+  "elapsed_seconds": 36.7698109999983
+}

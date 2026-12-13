@@ -1,0 +1,126 @@
+{
+  "model": {
+    "A": 1.16,
+    "L": 3.141592653589793,
+    "s_max": 0.279,
+    "s_target": 0.195
+  },
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "critical": {
+    "s": 0.23729424104409827,
+    "n": 0.7855774930324413,
+    "mode": 1,
+    "fold_s": 0.4464842081733106,
+    "lambda1_at_0": 0.15999999999999992,
+    "lambda1_at_smax": -0.0709496303739876,
+    "cubic_coefficient": -1.3339999999999987,
+    "lambda_slope": -1.492380648494209,
+    "classification": "Nondegenerate pitchfork, supercritical in mu=lambda_1, opens to smaller s. Full dynamical stability is not implied."
+  },
+  "sphere": {
+    "radius": 0.02,
+    "plus": {
+      "s": 0.23657936093743379,
+      "a1": 0.028277947010036296,
+      "west": 0.8143711545539852,
+      "east": 0.7578163774912635,
+      "minimum": 0.7578163774912635,
+      "maximum": 0.8143711545539852,
+      "mean": 0.7859945464062366,
+      "boundary_residual": 3.903127820947816e-18
+    },
+    "minus": {
+      "s": 0.23657936093743048,
+      "a1": -0.02827794701003552,
+      "west": 0.7578163774912675,
+      "east": 0.8143711545539879,
+      "minimum": 0.7578163774912675,
+      "maximum": 0.8143711545539879,
+      "mean": 0.7859945464062398,
+      "boundary_residual": 2.366813342535856e-16
+    }
+  },
+  "target": {
+    "homogeneous": 0.8266910450130296,
+    "plus": {
+      "s": 0.195,
+      "a1": 0.21617687520406523,
+      "west": 1.0331786799264717,
+      "east": 0.6013791607135126,
+      "minimum": 0.6013791607135126,
+      "maximum": 1.0331786799264717,
+      "mean": 0.8122926176724911,
+      "boundary_residual": 3.8510861166685117e-16
+    },
+    "minus": {
+      "s": 0.195,
+      "a1": -0.21617687520406267,
+      "west": 0.601379160713515,
+      "east": 1.033178679926469,
+      "minimum": 0.601379160713515,
+      "maximum": 1.033178679926469,
+      "mean": 0.8122926176724911,
+      "boundary_residual": 1.222980050563649e-16
+    }
+  },
+  "continuation": {
+    "parameter_step": 0.001,
+    "parameter_points": [
+      43,
+      43
+    ],
+    "arclength_step": 0.005,
+    "arclength_points": [
+      46,
+      34
+    ],
+    "arclength_target_landing": "Fixed-s correction after first crossing of s=0.195",
+    "refined_parameter_step": 0.0005
+  },
+  "solver_settings": {
+    "base": {
+      "rtol": 1e-10,
+      "atol": 1e-12,
+      "max_step": 0.1
+    },
+    "refined": {
+      "rtol": 1e-12,
+      "atol": 1e-14,
+      "max_step": 0.05
+    },
+    "collocation_tol": 1e-10
+  },
+  "validation": {
+    "critical_eigenvalue_residual": 4.440892098500626e-16,
+    "max_boundary_residual_all_paths": 6.895525817007808e-16,
+    "sphere_radius_error": 2.3592239273284576e-16,
+    "sphere_quadrature_radius_error": 2.185751579730777e-16,
+    "mirror_profile_error": 1.3211653993039363e-14,
+    "pseudo_arclength_corrector_residual": 6.895525817007808e-16,
+    "parameter_vs_arclength_endpoint_error": 1.2212453270876722e-15,
+    "shooting_vs_collocation_error": 6.428191312579656e-13,
+    "collocation_max_rms_residual": 9.982099991098495e-11,
+    "tighter_tolerance_half_step_profile_error": 1.199040866595169e-14,
+    "finite_difference_ode_residual_801_points": 1.36667427375059e-10
+  },
+  "validation_limits": {
+    "critical_eigenvalue_residual": 1e-10,
+    "max_boundary_residual_all_paths": 2e-10,
+    "sphere_radius_error": 1e-09,
+    "sphere_quadrature_radius_error": 1e-09,
+    "mirror_profile_error": 1e-08,
+    "pseudo_arclength_corrector_residual": 2e-10,
+    "parameter_vs_arclength_endpoint_error": 1e-08,
+    "shooting_vs_collocation_error": 1e-08,
+    "collocation_max_rms_residual": 2e-10,
+    "tighter_tolerance_half_step_profile_error": 1e-08,
+    "finite_difference_ode_residual_801_points": 5e-06
+  },
+  "validation_pass": true,
+  "elapsed_seconds": 17.678914799998893
+}

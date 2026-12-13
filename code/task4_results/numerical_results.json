@@ -1,0 +1,39 @@
+{
+  "source": "s(x,y)=sbar+epsilon*cos(pi*y/Ly)",
+  "epsilon": 0.001,
+  "mean_release": 0.093,
+  "source_mean": 1.136300227102609e-16,
+  "source_minimum": 0.092,
+  "final_a_y": {
+    "epsilon_plus": -0.14409036943210196,
+    "epsilon_minus": 0.14409036935836408
+  },
+  "final_branch": {
+    "epsilon_plus": "north-extended",
+    "epsilon_minus": "south-extended"
+  },
+  "mirror_error": 1.49910084346061e-10,
+  "uniform_parameter_error": 0.0,
+  "q3_branch_match_errors": {
+    "positive_to_south": 0.3294015681579421,
+    "positive_to_north": 6.412887998408223e-10,
+    "negative_to_south": 5.346845188825e-10,
+    "negative_to_north": 0.3294015680491962
+  },
+  "continuation_points": {
+    "1": 14,
+    "-1": 14
+  },
+  "validation": {
+    "mean_source_error": 1.136300227102609e-16,
+    "uniform_parameter_error": 0.0,
+    "mirror_error": 1.49910084346061e-10
+  },
+  "validation_limits": {
+    "mean_source_error": 1e-12,
+    "uniform_parameter_error": 1e-10,
+    "mirror_error": 0.0002
+  },
+  "validation_pass": true,
+  "elapsed_seconds": 22.973538099999132
+}

@@ -1,0 +1,51 @@
+{
+  "s": 0.093,
+  "critical_s": 0.12772442930324257,
+  "critical_west": 1.2121206238241364,
+  "normal_form_C": 1.1456640377876488,
+  "mu_slope": 0.978756390673796,
+  "stripe": {
+    "minimum": 0.5256596319647467,
+    "maximum": 1.28500585935768,
+    "contour_x": 1.282784768111733
+  },
+  "south_extended": {
+    "minimum": 0.46574092100186226,
+    "maximum": 1.4014668370300378,
+    "a_y": 0.1440903659051602,
+    "contour_south": 1.7010238855062823,
+    "contour_north": 0.6659025402149573
+  },
+  "north_extended": {
+    "minimum": 0.4657409210011703,
+    "maximum": 1.4014668370291747,
+    "a_y": -0.1440903659049429,
+    "contour_south": 0.6659025402103617,
+    "contour_north": 1.7010238855037987
+  },
+  "sphere_s": [
+    0.12678034819590037,
+    0.12678034819524195
+  ],
+  "sphere_radius": 0.02,
+  "checks": {
+    "critical_eigenvalue": 4.574118861455645e-14,
+    "boundary": 1.1845055780831952e-12,
+    "sphere_radius": 3.896188927043909e-15,
+    "mirror": 1.5518697438210438e-12,
+    "arclength_plane": 1.169203622808368e-15,
+    "parameter_vs_arclength": 4.910294393312142e-12,
+    "rank3_to_rank4": 1.6875436108509945e-06,
+    "rank4_to_rank5": 7.172980981406951e-08,
+    "pde_rank3": 3.7051807518367896e-05,
+    "pde_rank4": 1.6559859447873304e-06,
+    "pde_rank5": 7.2599889711089105e-09,
+    "independent_fd41": 0.001072451782066608,
+    "independent_fd81": 0.00026857057853835187,
+    "fd_refinement_ratio": 3.9931841674662882,
+    "maximum_projected_shooting": 1.7854055094166515e-12,
+    "maximum_final_sweep_change": 1.9720811206269673e-08
+  },
+  "method": "Alternating generalised Kantorovich with both projected BVPs solved by variational multiple shooting. Rank 3 paths and rank 5 final maps",
+  "coordinate_convention": "x=0 west, x=pi east, y=0 south, y=Ly north"
+}

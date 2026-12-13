@@ -1,0 +1,42 @@
+{
+  "odd_source": {
+    "profile": "cos(pi*y/Ly)",
+    "epsilon": 0.001,
+    "detached_arc_points": 45,
+    "numerical_fold": {
+      "release": 0.10658443888793888,
+      "a_y": 0.06798075007384907
+    },
+    "max_arclength_plane_error": 1.1875121112142617e-12,
+    "continuation_failure": null
+  },
+  "even_control": {
+    "profile": "cos(2*pi*y/Ly)",
+    "epsilon": 0.001,
+    "reflection_error": 1.8346990593443024e-10,
+    "a_y_plus": 0.14397275211446942,
+    "a_y_minus": -0.14397275220706757
+  },
+  "normal_form": {
+    "phi_mean": 0.9822744569810345,
+    "C_in_a_y": 1.1873850573146267,
+    "imperfection": 0.00048243155441869315,
+    "fold_s": 0.11514731588707297,
+    "fold_a_y": 0.05878565709556395
+  },
+  "unforced_critical": {
+    "s": 0.12772442930324257,
+    "C": 1.1456640377876488,
+    "mu_slope": 0.978756390673796
+  },
+  "validation": {
+    "arclength_plane_error": 1.1875121112142617e-12,
+    "even_control_mirror_error": 1.8346990593443024e-10
+  },
+  "validation_limits": {
+    "arclength_plane_error": 1e-06,
+    "even_control_mirror_error": 0.0002
+  },
+  "validation_pass": true,
+  "elapsed_seconds": 28.61200629999803
+}
